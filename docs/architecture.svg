@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <!-- ImageCleaner architecture schematic. Hand-written SVG (a diagram, not a photo). -->
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#475569"/>
+    </marker>
+    <style>
+      .title   { font-size: 22px; font-weight: 700; fill: #0f172a; }
+      .subtitle{ font-size: 13px; fill: #475569; }
+      .h       { font-size: 13.5px; font-weight: 700; fill: #0f172a; }
+      .t       { font-size: 12px; fill: #334155; }
+      .small   { font-size: 11px; fill: #64748b; }
+      .flow    { stroke: #475569; stroke-width: 1.6; fill: none; marker-end: url(#arrow); }
+      .grey    { fill: #f1f5f9; stroke: #94a3b8; stroke-width: 1.2; }
+      .blue    { fill: #e0ecff; stroke: #3b6fd8; stroke-width: 1.2; }
+      .blueBox { fill: #f5f8ff; stroke: #3b6fd8; stroke-width: 1.6; stroke-dasharray: 6 4; }
+      .amber   { fill: #fff4dc; stroke: #d39a1f; stroke-width: 1.2; }
+      .purple  { fill: #f1e9ff; stroke: #8a5cd6; stroke-width: 1.2; }
+      .green   { fill: #e3f6ea; stroke: #2f9e5b; stroke-width: 1.8; }
+      .slate   { fill: #ffffff; stroke: #64748b; stroke-width: 1.2; }
+      .pill    { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.2; }
+      .big     { font-size: 20px; font-weight: 700; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="660" fill="#ffffff"/>
+
+  <!-- Title -->
+  <text class="title" x="20" y="38">ImageCleaner: AI image analysis pipeline</text>
+  <text class="subtitle" x="20" y="60">Vision-language model + prompt engineering + a classification head trained on the user's own decisions. Runs fully on-device (CPU).</text>
+
+  <!-- A. Input -->
+  <rect class="slate" x="20" y="200" width="120" height="90" rx="10"/>
+  <text class="h" x="80" y="236" text-anchor="middle">Image folder</text>
+  <text class="t" x="80" y="256" text-anchor="middle">local · private</text>
+
+  <!-- B. Classical computer vision -->
+  <rect class="grey" x="165" y="170" width="190" height="150" rx="10"/>
+  <text class="h" x="260" y="194" text-anchor="middle">Classical computer vision</text>
+  <text class="t" x="260" y="218" text-anchor="middle">duplicates · difference hash</text>
+  <text class="t" x="260" y="238" text-anchor="middle">blur · Laplacian variance</text>
+  <text class="t" x="260" y="258" text-anchor="middle">exposure · histogram tails</text>
+  <text class="small" x="260" y="290" text-anchor="middle">fast pre-filter, no AI</text>
+
+  <!-- C. Vision-language model container -->
+  <rect class="blueBox" x="380" y="80" width="420" height="305" rx="14"/>
+  <text class="h" x="590" y="103" text-anchor="middle">Vision-language model: CLIP ViT-B/32 (frozen)</text>
+
+  <!-- Prompt engineering -->
+  <rect class="amber" x="620" y="115" width="160" height="52" rx="8"/>
+  <text class="h" x="700" y="137" text-anchor="middle">Prompt engineering</text>
+  <text class="t" x="700" y="156" text-anchor="middle">19 categories · 91 prompts</text>
+
+  <!-- Encoders -->
+  <rect class="blue" x="400" y="185" width="160" height="50" rx="8"/>
+  <text class="h" x="480" y="206" text-anchor="middle">Image encoder</text>
+  <text class="t" x="480" y="224" text-anchor="middle">Vision Transformer</text>
+
+  <rect class="blue" x="620" y="185" width="160" height="50" rx="8"/>
+  <text class="h" x="700" y="206" text-anchor="middle">Text encoder</text>
+  <text class="t" x="700" y="224" text-anchor="middle">Transformer</text>
+
+  <!-- Embeddings -->
+  <rect class="blue" x="400" y="255" width="160" height="48" rx="8"/>
+  <text class="h" x="480" y="275" text-anchor="middle">Image embedding</text>
+  <text class="t" x="480" y="293" text-anchor="middle">512-d vector</text>
+
+  <rect class="blue" x="620" y="255" width="160" height="48" rx="8"/>
+  <text class="h" x="700" y="275" text-anchor="middle">Prompt embeddings</text>
+  <text class="t" x="700" y="293" text-anchor="middle">91 × 512</text>
+
+  <!-- Zero-shot scoring -->
+  <rect class="blue" x="620" y="318" width="160" height="58" rx="8"/>
+  <text class="h" x="700" y="338" text-anchor="middle">Zero-shot scoring</text>
+  <text class="t" x="700" y="355" text-anchor="middle">similarity · softmax</text>
+  <text class="t" x="700" y="370" text-anchor="middle">priority rules</text>
+
+  <!-- D. Face analysis -->
+  <rect class="purple" x="830" y="295" width="165" height="100" rx="10"/>
+  <text class="h" x="912" y="318" text-anchor="middle">Face analysis</text>
+  <text class="t" x="912" y="338" text-anchor="middle">MediaPipe BlazeFace</text>
+  <text class="t" x="912" y="355" text-anchor="middle">+ FaceLandmarker</text>
+  <text class="t" x="912" y="375" text-anchor="middle">blur rescue · closed eyes</text>
+
+  <!-- E. Classification head -->
+  <rect class="green" x="400" y="430" width="380" height="110" rx="12"/>
+  <text class="h" x="590" y="455" text-anchor="middle">Classification head: personalized to the user</text>
+  <text class="t" x="590" y="477" text-anchor="middle">logistic regression on the 512-d image embedding</text>
+  <text class="t" x="590" y="496" text-anchor="middle">trained on the user's own keep / delete decisions</text>
+  <text class="t" x="590" y="515" text-anchor="middle">cross-validated · threshold sweep → veto gate (score ≥ 0.25)</text>
+  <text class="small" x="590" y="532" text-anchor="middle">one dot product per image: no extra model, no extra latency</text>
+
+  <!-- F. Decision gate -->
+  <rect class="slate" x="830" y="430" width="165" height="110" rx="10"/>
+  <text class="h" x="912" y="455" text-anchor="middle">Decision gate</text>
+  <text class="t" x="912" y="477" text-anchor="middle">suggest deletion only if</text>
+  <text class="t" x="912" y="494" text-anchor="middle">the AI proposes it</text>
+  <text class="t" x="912" y="511" text-anchor="middle">AND the head agrees</text>
+
+  <!-- G. Human review -->
+  <rect class="slate" x="1020" y="430" width="160" height="110" rx="10"/>
+  <text class="h" x="1100" y="455" text-anchor="middle">Human review</text>
+  <text class="t" x="1100" y="477" text-anchor="middle">sort into folders (undo)</text>
+  <text class="t" x="1100" y="494" text-anchor="middle">Recycle Bin</text>
+  <text class="t" x="1100" y="511" text-anchor="middle">CSV / JSON report</text>
+
+  <!-- Flow arrows -->
+  <path class="flow" d="M140,245 L163,245"/>
+  <path class="flow" d="M355,245 L372,245 L372,210 L398,210"/>
+  <path class="flow" d="M700,167 L700,183"/>
+  <path class="flow" d="M480,235 L480,253"/>
+  <path class="flow" d="M700,235 L700,253"/>
+  <path class="flow" d="M700,303 L700,316"/>
+  <path class="flow" d="M560,279 L590,279 L590,347 L618,347"/>
+  <path class="flow" d="M780,347 L828,347"/>
+  <path class="flow" d="M480,303 L480,428"/>
+  <path class="flow" d="M912,395 L912,428"/>
+  <path class="flow" d="M780,485 L828,485"/>
+  <path class="flow" d="M995,485 L1018,485"/>
+  <text class="small" x="488" y="410">embedding reused</text>
+
+  <!-- Results strip -->
+  <text class="h" x="20" y="580">Measured precision of suggested deletions (466 hand-labelled images)</text>
+
+  <rect class="pill" x="20" y="594" width="300" height="50" rx="25"/>
+  <text class="big" x="60" y="626" fill="#64748b">81.7%</text>
+  <text class="t" x="135" y="624">zero-shot baseline</text>
+
+  <path class="flow" d="M325,619 L355,619"/>
+
+  <rect class="pill" x="360" y="594" width="380" height="50" rx="25"/>
+  <text class="big" x="400" y="626" fill="#b7791f">90.8%</text>
+  <text class="t" x="475" y="624">+ prompt engineering &amp; rules</text>
+
+  <path class="flow" d="M745,619 L775,619"/>
+
+  <rect class="pill" x="780" y="594" width="400" height="50" rx="25"/>
+  <text class="big" x="820" y="626" fill="#2f9e5b">92.3%</text>
+  <text class="t" x="895" y="624">+ classification head (recall 70.6%)</text>
+</svg>

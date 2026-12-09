@@ -1,0 +1,21 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+torch>=2.7.0
+transformers>=4.40
+huggingface_hub>=0.24
+Pillow>=10.0
+numpy>=1.24
+
+# CLIP (openai/clip-vit-base-patch32 by default - see config.CLIP_MODEL_NAME)
+# runs via transformers + PyTorch. Both ship prebuilt wheels for every
+# platform this app targets, including native ARM64 Windows - unlike the
+# old llama-cpp-python dependency, nothing here compiles from source.
+# The --extra-index-url above is PyTorch's own CPU-only wheel index: without
+# it, plain PyPI would resolve `torch` to its default CUDA-bundled build on
+# x64 (much larger, and pointless without an NVIDIA GPU), and has no ARM64
+# Windows wheel at all.
+#
+# Still run setup_env.ps1 rather than a bare `pip install -r
+# requirements.txt`: it picks the Python interpreter matching this machine's
+# true CPU architecture, which is what selects the right wheel variant
+# (win_amd64 vs win_arm64) in the first place.

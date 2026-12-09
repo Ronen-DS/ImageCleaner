@@ -1,0 +1,8 @@
+# Installed into .venv-mediapipe (a separate, always-x64 helper venv - see
+# setup_env.ps1 and config.py's "Eye-blink" section for why), not the main
+# .venv: mediapipe depends on opencv-contrib-python, which has no ARM64
+# Windows wheel and fails to build from source (a real MSVC compiler bug).
+
+mediapipe>=0.10
+Pillow>=10.0
+numpy>=1.24

@@ -1,0 +1,412 @@
+[
+  {
+    "file": "synthetic_images/finger_1.jpg",
+    "effect": "finger",
+    "settings": {
+      "corner": "top-right",
+      "size": 0.49,
+      "skin_rgb": [
+        196,
+        154,
+        100
+      ]
+    },
+    "source_file": "downloaded_images/paintings_1.jpg",
+    "source_topic": "paintings",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Oil_on_Canvas_Portrait_of_Dred_Scott_(cropped).jpg",
+    "license": "Modified from source; original license: Public domain",
+    "author": "Schultze, Louis"
+  },
+  {
+    "file": "synthetic_images/finger_2.jpg",
+    "effect": "finger",
+    "settings": {
+      "corner": "bottom-right",
+      "size": 0.46,
+      "skin_rgb": [
+        195,
+        133,
+        109
+      ]
+    },
+    "source_file": "downloaded_images/street_scenes_3.jpg",
+    "source_topic": "street_scenes",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Street_Intersection_at_Zamboanga_City_Town.jpg",
+    "license": "Modified from source; original license: CC0",
+    "author": "Nhrjmhll"
+  },
+  {
+    "file": "synthetic_images/finger_3.jpg",
+    "effect": "finger",
+    "settings": {
+      "corner": "top-left",
+      "size": 0.56,
+      "skin_rgb": [
+        224,
+        146,
+        109
+      ]
+    },
+    "source_file": "downloaded_images/space_2.jpg",
+    "source_topic": "space",
+    "source_url": "https://images.nasa.gov/details/PIA08516",
+    "license": "Modified from source; original license: NASA media (public domain, see https://www.nasa.gov/nasa-brand-center/images-and-media/)",
+    "author": "NASA/JPL-Caltech/ UC Berkeley"
+  },
+  {
+    "file": "synthetic_images/finger_4.jpg",
+    "effect": "finger",
+    "settings": {
+      "corner": "bottom-right",
+      "size": 0.57,
+      "skin_rgb": [
+        190,
+        130,
+        122
+      ]
+    },
+    "source_file": "downloaded_images/old_manuscripts_3.jpg",
+    "source_topic": "old_manuscripts",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Owl_with_three_smaller_birds,_in_manuscript_page.jpg",
+    "license": "Modified from source; original license: CC0",
+    "author": "None"
+  },
+  {
+    "file": "synthetic_images/finger_5.jpg",
+    "effect": "finger",
+    "settings": {
+      "corner": "bottom-left",
+      "size": 0.51,
+      "skin_rgb": [
+        203,
+        141,
+        101
+      ]
+    },
+    "source_file": "downloaded_images/dogs_3.jpg",
+    "source_topic": "dogs",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_an_extraordinary_musical_dog_by_Philip_Reinagle_1805.jpg",
+    "license": "Modified from source; original license: Public domain",
+    "author": "Philip Reinagle"
+  },
+  {
+    "file": "synthetic_images/pocket_1.jpg",
+    "effect": "pocket",
+    "settings": {
+      "zoom": 2.9,
+      "brightness": 0.18
+    },
+    "source_file": "downloaded_images/street_scenes_1.jpg",
+    "source_topic": "street_scenes",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Busy_street_with_pedestrians_in_Dhaka,_Bangladesh.jpg",
+    "license": "Modified from source; original license: Public domain",
+    "author": "Sorensen, Clarence Woodrow, 1907-1982"
+  },
+  {
+    "file": "synthetic_images/pocket_2.jpg",
+    "effect": "pocket",
+    "settings": {
+      "zoom": 2.62,
+      "brightness": 0.17
+    },
+    "source_file": "downloaded_images/cats_5.jpg",
+    "source_topic": "cats",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tired_20-year-old_cat.jpg",
+    "license": "Modified from source; original license: CC BY 2.0 fr",
+    "author": "Dimitri “Diti” Torterat"
+  },
+  {
+    "file": "synthetic_images/pocket_3.jpg",
+    "effect": "pocket",
+    "settings": {
+      "zoom": 3.37,
+      "brightness": 0.16
+    },
+    "source_file": "downloaded_images/street_scenes_2.jpg",
+    "source_topic": "street_scenes",
+    "source_url": "https://commons.wikimedia.org/wiki/File:DSCF0720_Busy_urban_street_scene_with_tuk-tuks_neon_signs_and_pedestrians_passing_shops_-_an_energetic_city_snapshot.jpg",
+    "license": "Modified from source; original license: CC BY-SA 4.0",
+    "author": "PattayaPatrol"
+  },
+  {
+    "file": "synthetic_images/pocket_4.jpg",
+    "effect": "pocket",
+    "settings": {
+      "zoom": 3.78,
+      "brightness": 0.14
+    },
+    "source_file": "downloaded_images/cats_3.jpg",
+    "source_topic": "cats",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cat_playing_with_a_lizard.jpg",
+    "license": "Modified from source; original license: CC BY-SA 4.0",
+    "author": "Basile Morin"
+  },
+  {
+    "file": "synthetic_images/pocket_5.jpg",
+    "effect": "pocket",
+    "settings": {
+      "zoom": 2.74,
+      "brightness": 0.15
+    },
+    "source_file": "downloaded_images/portraits_4.jpg",
+    "source_topic": "portraits",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Self-portrait_of_Abraham_Bogardus.jpg",
+    "license": "Modified from source; original license: Public domain",
+    "author": "Abraham Bogardus / Adam Cuerden"
+  },
+  {
+    "file": "synthetic_images/compressed_1.jpg",
+    "effect": "compressed",
+    "settings": {
+      "scale": 0.1,
+      "jpeg_quality": 6
+    },
+    "source_file": "downloaded_images/portraits_4.jpg",
+    "source_topic": "portraits",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Self-portrait_of_Abraham_Bogardus.jpg",
+    "license": "Modified from source; original license: Public domain",
+    "author": "Abraham Bogardus / Adam Cuerden"
+  },
+  {
+    "file": "synthetic_images/compressed_2.jpg",
+    "effect": "compressed",
+    "settings": {
+      "scale": 0.11,
+      "jpeg_quality": 8
+    },
+    "source_file": "downloaded_images/paintings_1.jpg",
+    "source_topic": "paintings",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Oil_on_Canvas_Portrait_of_Dred_Scott_(cropped).jpg",
+    "license": "Modified from source; original license: Public domain",
+    "author": "Schultze, Louis"
+  },
+  {
+    "file": "synthetic_images/compressed_3.jpg",
+    "effect": "compressed",
+    "settings": {
+      "scale": 0.13,
+      "jpeg_quality": 4
+    },
+    "source_file": "downloaded_images/food_dishes_1.jpg",
+    "source_topic": "food_dishes",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Lunch_dish_(pumpkin_sauce,_potatoes_and_chicken_steak).jpg",
+    "license": "Modified from source; original license: CC BY-SA 4.0",
+    "author": "Petar Milošević"
+  },
+  {
+    "file": "synthetic_images/compressed_4.jpg",
+    "effect": "compressed",
+    "settings": {
+      "scale": 0.13,
+      "jpeg_quality": 3
+    },
+    "source_file": "downloaded_images/architecture_5.jpg",
+    "source_topic": "architecture",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Western_Facade_of_Peterborough_Cathedral_-_geograph.org.uk_-_8057962.jpg",
+    "license": "Modified from source; original license: CC BY-SA 2.0",
+    "author": "Chris Heaton"
+  },
+  {
+    "file": "synthetic_images/compressed_5.jpg",
+    "effect": "compressed",
+    "settings": {
+      "scale": 0.1,
+      "jpeg_quality": 3
+    },
+    "source_file": "downloaded_images/old_manuscripts_2.jpg",
+    "source_topic": "old_manuscripts",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Manuscript_page_-_British_Library_Harley_2253_f._67.jpg",
+    "license": "Modified from source; original license: Public domain",
+    "author": ""
+  },
+  {
+    "file": "synthetic_images/motion_blur_1.jpg",
+    "effect": "motion_blur",
+    "settings": {
+      "length_px": 45,
+      "angle_deg": 38.3
+    },
+    "source_file": "downloaded_images/cats_1.jpg",
+    "source_topic": "cats",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cat_November_2010-1a.jpg",
+    "license": "Modified from source; original license: CC BY-SA 3.0",
+    "author": "Alvesgaspar"
+  },
+  {
+    "file": "synthetic_images/motion_blur_2.jpg",
+    "effect": "motion_blur",
+    "settings": {
+      "length_px": 56,
+      "angle_deg": 71.2
+    },
+    "source_file": "downloaded_images/mountains_1.jpg",
+    "source_topic": "mountains",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mountain_Peak,_Alaska_(1999).jpg",
+    "license": "Modified from source; original license: CC BY-SA 4.0",
+    "author": "Godot13"
+  },
+  {
+    "file": "synthetic_images/motion_blur_3.jpg",
+    "effect": "motion_blur",
+    "settings": {
+      "length_px": 54,
+      "angle_deg": 25.7
+    },
+    "source_file": "downloaded_images/dogs_3.jpg",
+    "source_topic": "dogs",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_an_extraordinary_musical_dog_by_Philip_Reinagle_1805.jpg",
+    "license": "Modified from source; original license: Public domain",
+    "author": "Philip Reinagle"
+  },
+  {
+    "file": "synthetic_images/motion_blur_4.jpg",
+    "effect": "motion_blur",
+    "settings": {
+      "length_px": 33,
+      "angle_deg": 44.4
+    },
+    "source_file": "downloaded_images/space_5.jpg",
+    "source_topic": "space",
+    "source_url": "https://images.nasa.gov/details/PIA15254",
+    "license": "Modified from source; original license: NASA media (public domain, see https://www.nasa.gov/nasa-brand-center/images-and-media/)",
+    "author": "ESA/NASA/JPL-Caltech/STScI"
+  },
+  {
+    "file": "synthetic_images/motion_blur_5.jpg",
+    "effect": "motion_blur",
+    "settings": {
+      "length_px": 60,
+      "angle_deg": 97.0
+    },
+    "source_file": "downloaded_images/food_dishes_4.jpg",
+    "source_topic": "food_dishes",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Fried_potatoes,_Dried_flowers,_Food_collage,_Plate_with_food,_Rostov-on-Don,_Russia.jpg",
+    "license": "Modified from source; original license: CC BY 4.0",
+    "author": "Vyacheslav Argenberg"
+  },
+  {
+    "file": "synthetic_images/too_dark_1.jpg",
+    "effect": "too_dark",
+    "settings": {
+      "brightness": 0.08
+    },
+    "source_file": "downloaded_images/old_manuscripts_3.jpg",
+    "source_topic": "old_manuscripts",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Owl_with_three_smaller_birds,_in_manuscript_page.jpg",
+    "license": "Modified from source; original license: CC0",
+    "author": "None"
+  },
+  {
+    "file": "synthetic_images/too_dark_2.jpg",
+    "effect": "too_dark",
+    "settings": {
+      "brightness": 0.11
+    },
+    "source_file": "downloaded_images/portraits_3.jpg",
+    "source_topic": "portraits",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Self_portrait_(8618889472).jpg",
+    "license": "Modified from source; original license: CC BY 2.0",
+    "author": "stacey svendsen from a little bit of everywhere"
+  },
+  {
+    "file": "synthetic_images/too_dark_3.jpg",
+    "effect": "too_dark",
+    "settings": {
+      "brightness": 0.13
+    },
+    "source_file": "downloaded_images/mountains_3.jpg",
+    "source_topic": "mountains",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Albert_Bierstadt_-_The_Rocky_Mountains,_Lander%27s_Peak.jpg",
+    "license": "Modified from source; original license: Public domain",
+    "author": "Albert Bierstadt"
+  },
+  {
+    "file": "synthetic_images/too_dark_4.jpg",
+    "effect": "too_dark",
+    "settings": {
+      "brightness": 0.07
+    },
+    "source_file": "downloaded_images/mountains_1.jpg",
+    "source_topic": "mountains",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mountain_Peak,_Alaska_(1999).jpg",
+    "license": "Modified from source; original license: CC BY-SA 4.0",
+    "author": "Godot13"
+  },
+  {
+    "file": "synthetic_images/too_dark_5.jpg",
+    "effect": "too_dark",
+    "settings": {
+      "brightness": 0.13
+    },
+    "source_file": "downloaded_images/cats_4.jpg",
+    "source_topic": "cats",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sleeping_cat_on_her_back.jpg",
+    "license": "Modified from source; original license: CC BY 2.0",
+    "author": "Umberto Salvagnin"
+  },
+  {
+    "file": "synthetic_images/washed_out_1.jpg",
+    "effect": "washed_out",
+    "settings": {
+      "brightness": 1.95,
+      "contrast": 0.46
+    },
+    "source_file": "downloaded_images/portraits_4.jpg",
+    "source_topic": "portraits",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Self-portrait_of_Abraham_Bogardus.jpg",
+    "license": "Modified from source; original license: Public domain",
+    "author": "Abraham Bogardus / Adam Cuerden"
+  },
+  {
+    "file": "synthetic_images/washed_out_2.jpg",
+    "effect": "washed_out",
+    "settings": {
+      "brightness": 2.37,
+      "contrast": 0.49
+    },
+    "source_file": "downloaded_images/space_5.jpg",
+    "source_topic": "space",
+    "source_url": "https://images.nasa.gov/details/PIA15254",
+    "license": "Modified from source; original license: NASA media (public domain, see https://www.nasa.gov/nasa-brand-center/images-and-media/)",
+    "author": "ESA/NASA/JPL-Caltech/STScI"
+  },
+  {
+    "file": "synthetic_images/washed_out_3.jpg",
+    "effect": "washed_out",
+    "settings": {
+      "brightness": 1.87,
+      "contrast": 0.53
+    },
+    "source_file": "downloaded_images/cats_5.jpg",
+    "source_topic": "cats",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tired_20-year-old_cat.jpg",
+    "license": "Modified from source; original license: CC BY 2.0 fr",
+    "author": "Dimitri “Diti” Torterat"
+  },
+  {
+    "file": "synthetic_images/washed_out_4.jpg",
+    "effect": "washed_out",
+    "settings": {
+      "brightness": 2.25,
+      "contrast": 0.5
+    },
+    "source_file": "downloaded_images/mountains_5.jpg",
+    "source_topic": "mountains",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Utah_Dunes_Landscape_-_West_Desert_District.jpg",
+    "license": "Modified from source; original license: Public domain",
+    "author": "Bureau of Land Management - Utah/Bob Wick"
+  },
+  {
+    "file": "synthetic_images/washed_out_5.jpg",
+    "effect": "washed_out",
+    "settings": {
+      "brightness": 2.0,
+      "contrast": 0.41
+    },
+    "source_file": "downloaded_images/architecture_4.jpg",
+    "source_topic": "architecture",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Le%C3%B3n_Cathedral,_west_facade,_Spain.jpg",
+    "license": "Modified from source; original license: CC0",
+    "author": "Joselodos"
+  }
+]

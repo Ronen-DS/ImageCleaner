@@ -1,0 +1,68 @@
+# --- Images: NEVER in version control (no exceptions) ----------------------
+test_images/
+blur_debug_crops/
+downloaded_images*/
+synthetic_images/
+# Hand-labelled evaluation images (Delete/Keep/...) and their labels file:
+# both private, both stay on the local machine.
+Train_test_images/
+labels/
+# Videos can sit in image folders too.
+*.mp4
+*.mov
+*.avi
+*.3gp
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+*.heic
+*.bmp
+*.tif
+*.tiff
+
+# --- Diagnostics / results / cache output ---------------------------------
+diagnostics/
+results/
+selftest_result.txt
+*.csv
+*.jsonl
+*.tmp
+*.log
+# The app's data folder lives in %LOCALAPPDATA%\ImageCleaner (outside the
+# project); listed in case a copy is ever made in here.
+AppData/
+ImageCleaner-data/
+
+# --- Python environments and bytecode ------------------------------------
+.venv/
+.venv-*/
+__pycache__/
+*.pyc
+*.pyo
+
+# --- Builds (PyInstaller output and its bundled model weights) -----------
+dist/
+dist-x64/
+build/work/
+build/work-x64/
+build/bundled_models/
+# (build/*.spec files ARE tracked - they're the build recipes)
+
+# --- Model weights, wherever they appear ----------------------------------
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.task
+*.tflite
+*.h5
+
+# --- Local Claude Code / editor files -------------------------------------
+.claude/settings.local.json
+.claude/scheduled_tasks.lock
+.vscode/
+.idea/
